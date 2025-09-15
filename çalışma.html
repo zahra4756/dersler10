@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        const data = '{"id":356,"type":"general","joke":"Why does a chicken coop only have two doors? Because if it had four doors it would be a chicken sedan."}';
+
+        let obj = JSON.parse(data);
+
+        obj.id = 157;
+
+        let newData = JSON.stringify(obj);
+
+        console.log(newData);</script>
+</body>
+</html>

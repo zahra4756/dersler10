@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <title>JSON Tapşırıq</title>
+</head>
+<body>
+    <h1>konsola bak</h1>
+  <script>
+    let car = `{
+      "brand": "BMW",
+      "year": 2020,
+      "color": "black"
+    }`;
+
+    let carObj = JSON.parse(car);
+
+    carObj.color = "red";
+
+    carObj.owner = "Həsən";
+
+    let newJson = JSON.stringify(carObj);
+    console.log(newJson);
+  </script>
+</body>
+</html>
